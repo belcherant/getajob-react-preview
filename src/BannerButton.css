@@ -1,0 +1,19 @@
+.banner-button {
+  background: #F5821F;
+  color: #fff;
+  border: 2px solid #F5821F;
+  border-radius: 7px;
+  padding: 7px 17px;         /* Original nav size */
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 16px;           /* Original nav font size */
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s, border 0.2s;
+}
+
+.banner-button:hover, .banner-button:focus {
+  background: #fff;
+  color: #F5821F;
+  border: 2px solid #F5821F;
+  text-decoration: none;
+}
